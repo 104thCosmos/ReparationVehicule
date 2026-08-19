@@ -5,6 +5,16 @@ Suite à la perte du buddies en jeu, les différents stands de maintenance de la
 Cette méthode permet à chaque membre autorisé de disposer des mêmes constructions et de pouvoir les faire apparaître rapidement en jeu sans avoir à les reconstruire manuellement.
 Ce guide explique comment installer les fichiers fournis afin d'accéder à l'ensemble des stands de maintenance de la 104th via l'outil Advanced Duplicator 2.
 
+## ⬇️ Téléchargement
+Pour le téléchargement, vous devez appuyer sur « Release » en bas à droite.
+
+![image info](./image/image_i_1.png)
+
+Par la suite, vous devez télécharger le fichier formation.zip
+
+![image info](./image/image_i_2.png)
+
+
 ## 📂 Accéder au dossier Advanced Duplicator 2
 Dans un premier temps, vous allez télécharger le fichier qui contient l’ensemble des formations.
 Une fois téléchargé, vous allez faire un clique droit sur le fichier ZIP et sélectionnez « extraire tout ». 
